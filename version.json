@@ -1,7 +1,7 @@
 {
-  "versionCode": 42,
-  "versionName": "42.0",
-  "url": "https://aka.doubaocdn.com/s/VC6RiiQOPA",
-  "sha256": "ba6a14baee6803eeeaef625be90c162d54bee9fe4c4660f453c173cede7f6fcb",
-  "changelog": "1. 课表导入：放行教务明文 HTTP，验证码和登录恢复正常；\n2. 新增开学日期设置，单双周、起止周和上课提醒按真实周次计算；\n3. 修复课表页因控件类型不匹配导致的闪退；\n4. 检查更新改为读取 GitHub 上的固定更新清单，应用内直接下载安装；\n5. 安装包下载后按清单里的 SHA-256 逐字节校验，不一致即丢弃，防止被篡改。"
+  "versionCode": 43,
+  "versionName": "43.0",
+  "url": "https://aka.doubaocdn.com/s/90kjn5WVZo",
+  "sha256": "fb622c045f80432910d9220ee2a61c910ecbb7081177ae299e4a36a07f1db9d0",
+  "changelog": "1. 底部导航新增「课表」，和活动、AI、我的一致并列；\n2. 上课提醒改为每天凌晨自动重排，全天不开 App 也不会漏提醒；\n3. AI 回复改成逐字显示，新增「停止」按钮、长按消息复制，上下文从 16 条加到 24 条；\n4. 更新检查接入 GitHub 固定清单，下载后按 SHA-256 校验。"
 }
